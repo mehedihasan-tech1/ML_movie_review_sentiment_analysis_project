@@ -1,0 +1,20 @@
+# Core data analysis
+numpy
+pandas
+
+# Visualization
+matplotlib
+seaborn
+
+# Machine learning and text vectorization
+scikit-learn
+
+# NLP utilities (optional, depending on notebook usage)
+nltk
+
+# Save and load trained models
+joblib
+
+# Notebook environment
+jupyter
+ipykernel
